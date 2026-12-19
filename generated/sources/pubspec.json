@@ -1752,16 +1752,16 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/oqs-4.4.0.tar.gz",
-        "sha256": "3f37adcc13b85193e9c1ad043f4cc4e7d906b8fa9b6a3b79bb2abab527fc8b4f",
+        "url": "https://pub.dev/api/archives/oqs-5.0.0.tar.gz",
+        "sha256": "41d77eb84d12b1db6b56513f0d11e4fc0bd8ec105ba9cd46e382e3ee254e6489",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/oqs-4.4.0"
+        "dest": ".pub-cache/hosted/pub.dev/oqs-5.0.0"
     },
     {
         "type": "inline",
-        "contents": "3f37adcc13b85193e9c1ad043f4cc4e7d906b8fa9b6a3b79bb2abab527fc8b4f",
+        "contents": "41d77eb84d12b1db6b56513f0d11e4fc0bd8ec105ba9cd46e382e3ee254e6489",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "oqs-4.4.0.sha256"
+        "dest-filename": "oqs-5.0.0.sha256"
     },
     {
         "type": "archive",
@@ -2098,6 +2098,20 @@
         "contents": "5095f0fc6e3f71d08adef8feccc8cea4f12eec18a2e31c2e8d82cb6019f4b097",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
         "dest-filename": "qr_flutter-4.1.0.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/qrypt_core-0.3.0.tar.gz",
+        "sha256": "364378660148570f7b47ceac654f37f3fdcea39b6743533954231c0c7ff5bf6c",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/qrypt_core-0.3.0"
+    },
+    {
+        "type": "inline",
+        "contents": "364378660148570f7b47ceac654f37f3fdcea39b6743533954231c0c7ff5bf6c",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "qrypt_core-0.3.0.sha256"
     },
     {
         "type": "archive",

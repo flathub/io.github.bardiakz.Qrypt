@@ -21,8 +21,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/open-quantum-safe/liboqs.git
-        tag: 0.16.0
-        commit: 5a1a854b0dc9f2141bdc771c555ee60c37950183
+        tag: 0.17.0
+        commit: 53cad902c0e2b9104de2497c0cf2c86d1f6a2b83
   - name: Qrypt
     buildsystem: simple
     build-options:
@@ -49,7 +49,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/bardiakz/qrypt.git
-        commit: d42cfde76b9ec07b9cdfed4f82499bc85d47b742
+        commit: 5df31215d9127a3481dc2b8c5fd77519d7f45481
       - generated/sources/pubspec.json
     modules:
       - generated/modules/flutter-sdk-3.52.0-0.1.pre.json
