@@ -49,7 +49,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/bardiakz/qrypt.git
-        commit: 85d54a3f56a8975c529f63b75dcaa6046e0a65db
+        commit: 03b96780433f8bb5402c2cab58263f6eb8ba436e
       - generated/sources/pubspec.json
     modules:
       - generated/modules/flutter-sdk-3.52.0-0.1.pre.json
